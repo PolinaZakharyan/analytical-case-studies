@@ -2,6 +2,8 @@
 
 ## Project Overview
 
-This case study documents an open-source investigation of employment-related information for a list of 50 graduates conducted during a 2026 analytical internship.
+The project investigated publicly available information on the professional activity and employment status of 50 graduates, using full names and regions as starting points.
 
-Starting with limited information — full names and regions — the research aimed to identify individuals and find verifiable evidence of their professional activity and employment.
+The research involved identifying potential matches, verifying whether the information referred to the intended individuals, and evaluating evidence of employment or other professional activity.
+
+The findings were documented in a structured monitoring dataset, distinguishing verified results from uncertain matches and cases where available evidence was insufficient.

@@ -4,8 +4,6 @@
 
 The project assessed 30 organizations as potential employers, examining legal, financial, reputational, and employment-related risks.
 
-The research drew on corporate registries, available financial data, legal records, job postings, employee and candidate reviews, media coverage, and information on veteran employment practices.
-
 The findings were organized into structured company profiles, with risk indicators assessed in context, preliminary employer reliability ratings, and concise analytical conclusions.
 
 ## Sources & Tools
@@ -26,6 +24,6 @@ Significant findings were checked against public records and other relevant sour
 
 Recruitment practices, working conditions, and public reputation were examined through job postings, reviews, company communications, and media coverage. Veteran employment practices were distinguished from general initiatives supporting veterans.
 
-4. Analysis and Reporting
+**4. Analysis and Reporting**
 
 Findings were synthesized into company-level assessments covering relevant risks, employment conditions, and employer reliability. Each assessment included supporting evidence and a concise analytical conclusion.

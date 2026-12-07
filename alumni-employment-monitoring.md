@@ -8,25 +8,27 @@ The research involved identifying potential matches, verifying whether the infor
 
 The findings were documented in a structured monitoring dataset, distinguishing verified results from uncertain matches and cases where available evidence was insufficient.
 
+## Sources & Tools
+
+Search engines, LinkedIn, Facebook, Instagram, Work.ua, YouControl, Opendatabot, public registers and declarations, university and employer websites, historical publications, photographs, and media coverage.
+
 ## Methodology
 
-**1. Initial Screening**
+**1. Initial Search**
 
-YouControl was used as a starting point for reviewing company records, available financial data, and automated risk indicators. The initial screening helped identify issues for further investigation, while significant findings were checked against public records and other relevant sources.
+Targeted searches explored name variations and potential matches across open sources. Regional information and participant categories helped narrow the search, while sensitive military-related details were treated cautiously and were not expected to be publicly available.
 
-**2. Risk Verification and Analysis**
+**2. Identity Verification**
 
-Potential risks were examined using public registers, court decisions, financial information, and other relevant sources. Automated risk indicators were assessed in context rather than treated as definitive findings.
+Potential matches were cross-checked using education, professional background, location, and other identifying details. In difficult cases, the research extended to family connections, biographical records, historical publications, photographs, and geographic clues. Evidence from different sources was compared to assess whether the findings referred to the intended individuals.
 
-For example, a warning concerning founders registered in an occupied city was examined alongside the organization's relocation history. The warning alone was not considered evidence of misconduct.
+**3. Employment Verification**
 
-Court records were reviewed with attention to the organization's role in the proceedings and the outcome of each case. Financial indicators were interpreted in relation to the organization's activities and funding model. Allegations and potential risks were distinguished from confirmed facts.
+Professional profiles, employer information, public records, and dated publications were compared to establish employment or other professional activity. Past employment was distinguished from current activity, and possible job changes were assessed against available evidence.
 
-**3. Employment and Reputation Research**
+**4. Evidence Assessment and Reporting**
 
-Official websites, current and archived job postings, employee and candidate reviews, social media, and news coverage were examined for information about recruitment practices, working conditions, and public reputation.
-
-Particular attention was paid to veteran employment practices. Programs providing services to veterans were distinguished from evidence of hiring veterans or supporting them as employees.
+Findings were evaluated based on the strength of identity matches and evidence of employment. Supporting sources, identification clues, and the reasoning behind assessments were documented to support further review by the Prometheus team.
 
 **4. Analysis and Reporting**
 

@@ -6,7 +6,7 @@ The project investigated publicly available information on the professional acti
 
 The research involved identifying potential matches, verifying whether the information referred to the intended individuals, and evaluating evidence of employment or other professional activity.
 
-The findings were documented in a structured monitoring dataset, distinguishing verified results from uncertain matches and cases where available evidence was insufficient.
+The findings distinguished verified information from possible matches, with supporting evidence documented for further review.
 
 ## Sources & Tools
 
@@ -30,8 +30,3 @@ Professional profiles, employer information, public records, and dated publicati
 
 Findings were evaluated based on the strength of identity matches and evidence of employment. Supporting sources, identification clues, and the reasoning behind assessments were documented to support further review by the Prometheus team.
 
-**4. Analysis and Reporting**
-
-The findings were consolidated into standardized company profiles, allowing consistent review and comparison of all 30 organizations.
-
-Each profile included relevant risk factors, supporting evidence and explanations, employment-related information, an employer reliability assessment, and a concise analytical conclusion. Significant gaps and uncertainties were documented where they affected the assessment.

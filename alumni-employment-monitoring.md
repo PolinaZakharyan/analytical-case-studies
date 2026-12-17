@@ -16,7 +16,7 @@ Search engines, LinkedIn, Facebook, Instagram, Work.ua, YouControl, Opendatabot,
 
 **1. Initial Search**
 
-Targeted searches explored name variations and potential matches across open sources. Regional information and participant categories helped narrow the search, while sensitive military-related details were treated cautiously and were not expected to be publicly available.
+Targeted searches explored name variations and potential matches across open sources. Regional information and participant categories helped narrow the search. Military-related information was treated as sensitive, and its absence from public sources was not considered evidence against a potential match.
 
 **2. Identity Verification**
 

@@ -45,3 +45,33 @@ Findings were synthesized into organization-level assessments covering relevant 
 **Investigation.** In January 2025, a sudden suspension of U.S. funding disrupted salary payments and temporarily halted key support services. More than 31 employees faced potential job losses. Emergency funding enabled the affected services to resume on February 1, preventing the threatened layoffs.
 
 **Finding.** The incident revealed a vulnerability in employment stability that was not reflected in the organization's favorable corporate risk assessment.
+
+## Results & Findings
+
+Thirty employer profiles were completed across six sectors, combining corporate screening with evidence on working conditions, recruitment practices, and veteran employment.
+
+![Employers by sector and preliminary assessment](assets/employer-sector-risk-combined.png)
+
+Twenty-six profiles received a favorable preliminary assessment, while four were flagged for closer attention. The assessments considered how well identified risks were supported by evidence and how they could affect employment conditions or job stability.
+
+### Employee and Candidate Feedback
+
+The availability of public feedback varied considerably across sectors.
+
+![Public review-platform coverage by sector](assets/employer-review-coverage-anonymized.png)
+
+The three IT companies had between 28 and 103 review-platform entries each, while 11 of 14 civil-society organizations had no relevant employee or candidate reviews. This difference affected the research approach: public feedback offered substantial material for some employers, while assessments of others relied more heavily on corporate records, independent reporting, and other sources.
+
+### Evidence of Veteran Employment
+
+The research distinguished veteran-support initiatives from documented employment within the organizations themselves.
+
+![Evidence of veterans working within assessed organizations](assets/employer-veteran-employment-evidence.png)
+
+Evidence of veterans employed in their own teams was found in seven profiles. Three others documented team involvement or paid project work without clearly established employment arrangements. No comparable evidence was found for the remaining 20 profiles.
+
+### Cross-Source Findings
+
+Cross-checking changed the interpretation of several risk indicators. Historical records helped explain occupation-related registration links following an organization's relocation. News reporting revealed funding disruptions at a veteran-support organization and confirmed staff reductions at an IT company, despite their favorable corporate or financial indicators. Court documents helped distinguish established violations from allegations and unresolved proceedings.
+
+The findings provided the Prometheus team with preliminary employer assessments that considered both potential employment opportunities and risks requiring closer attention.

@@ -14,7 +14,7 @@ YouControl (temporary access provided during the course), Opendatabot, public co
 
 **1. Initial Screening**
 
-Business information platforms, public registers, and other open sources were used to build an initial picture of each organization and identify issues requiring closer investigation. The availability of corporate and financial information varied, particularly for some miltech companies where certain records were restricted.
+Business information platforms, public registers, and other open sources were used to build an initial picture of each organization and identify issues requiring closer investigation. The availability of corporate and financial information varied, particularly for some MilTech companies where certain records were restricted.
 
 **2. Risk Verification and Analysis**
 
@@ -72,7 +72,7 @@ Evidence of veterans employed in their own teams was found in seven profiles. Th
 
 ### Cross-Source Findings
 
-Cross-checking changed the interpretation of several risk indicators. Historical records helped explain occupation-related registration links following an organization's relocation. News reporting revealed funding disruptions at a veteran-support organization and confirmed staff reductions at an IT company, despite their favorable corporate or financial indicators. Court documents helped distinguish established violations from allegations and unresolved proceedings.
+Cross-checking changed the interpretation of several risk indicators. Historical records helped explain an automated risk warning related to the organization's registration history. News reporting revealed funding disruptions at a veteran-support organization and confirmed staff reductions at an IT company, despite their favorable corporate or financial indicators. Court documents helped distinguish established violations from allegations and unresolved proceedings.
 
 The findings provided the Prometheus team with preliminary employer assessments that considered both potential employment opportunities and risks requiring closer attention.
 

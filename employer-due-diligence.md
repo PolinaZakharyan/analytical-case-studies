@@ -75,3 +75,9 @@ Evidence of veterans employed in their own teams was found in seven profiles. Th
 Cross-checking changed the interpretation of several risk indicators. Historical records helped explain occupation-related registration links following an organization's relocation. News reporting revealed funding disruptions at a veteran-support organization and confirmed staff reductions at an IT company, despite their favorable corporate or financial indicators. Court documents helped distinguish established violations from allegations and unresolved proceedings.
 
 The findings provided the Prometheus team with preliminary employer assessments that considered both potential employment opportunities and risks requiring closer attention.
+
+## Limitations
+
+The research was based on publicly available information collected during a limited period in 2026. Some corporate records, particularly in MilTech, were restricted, while independent employee feedback was unevenly available across sectors. Employment conditions and veteran hiring practices could not always be independently verified.
+
+The visualizations were based on qualitative research notes and retrospective categorization. The 30 selected employer profiles do not constitute a representative industry sample, and the assessments may change as new information becomes available.

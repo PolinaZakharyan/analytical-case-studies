@@ -4,7 +4,7 @@
 
 The project assessed 30 organizations as potential employers, examining legal, financial, reputational, and employment-related risks.
 
-The findings were organized into structured company profiles, with risk indicators assessed in context, preliminary employer reliability assessments, and concise analytical conclusions.
+The findings were organized into structured employer profiles, with risk indicators assessed in context, preliminary employer reliability assessments, and concise analytical conclusions.
 
 ## Sources & Tools
 
@@ -18,7 +18,7 @@ Business information platforms, public registers, and other open sources were us
 
 **2. Risk Verification and Analysis**
 
-Significant findings were checked against public records and other relevant sources. Court cases were examined with attention to the organization's role and the outcome of proceedings. Financial indicators were interpreted in the context of its activities and funding model.
+Significant findings were checked against public records and other relevant sources. Court cases were examined with attention to the organization's role and the outcome of proceedings. Financial indicators were interpreted in the context of each organization's activities and funding model.
 
 **3. Employment and Reputation Research**
 
@@ -42,7 +42,7 @@ Findings were synthesized into organization-level assessments covering relevant 
 
 **Challenge.** A veteran-support organization received a Class A corporate risk rating and showed positive financial indicators, suggesting a favorable corporate profile.
 
-**Investigation.** In January 2025, a sudden suspension of U.S. funding disrupted salary payments and temporarily halted key support services. More than 31 employees faced potential job losses. Emergency funding enabled the affected services to resume on February 1, preventing the threatened layoffs.
+**Investigation.** In January 2025, a sudden suspension of U.S. funding disrupted salary payments and temporarily halted key support services. Thirty-one employees faced potential job losses. Emergency funding enabled the affected services to resume on February 1, preventing the threatened layoffs.
 
 **Finding.** The incident revealed a vulnerability in employment stability that was not reflected in the organization's favorable corporate risk assessment.
 
@@ -60,7 +60,7 @@ The availability of public feedback varied considerably across sectors.
 
 ![Public review-platform coverage by sector](assets/employer-review-coverage-anonymized.png)
 
-The three IT companies had between 28 and 103 review-platform entries each, while 11 of 14 civil-society organizations had no relevant employee or candidate reviews. This difference affected the research approach: public feedback offered substantial material for some employers, while assessments of others relied more heavily on corporate records, independent reporting, and other sources.
+The three IT companies had between 28 and 103 review-platform entries each, while 11 of 14 civil-society profiles had no relevant employee or candidate reviews. This difference affected the research approach: public feedback offered substantial material for some employers, while assessments of others relied more heavily on corporate records, independent reporting, and other sources.
 
 ### Evidence of Veteran Employment
 
@@ -78,6 +78,6 @@ The findings provided the Prometheus team with preliminary employer assessments 
 
 ## Limitations
 
-The research was based on publicly available information collected during a limited period in 2026. Some corporate records, particularly in MilTech, were restricted, while independent employee feedback was unevenly available across sectors. Employment conditions and veteran hiring practices could not always be independently verified.
+The research was based on publicly available information collected during a four-week internship in 2026. Some corporate records, particularly in MilTech, were restricted, while independent employee feedback was unevenly available across sectors. Employment conditions and veteran hiring practices could not always be independently verified.
 
 The visualizations were based on qualitative research notes and retrospective categorization. The 30 selected employer profiles do not constitute a representative industry sample, and the assessments may change as new information becomes available.

@@ -62,7 +62,7 @@ Research produced biographical or professional findings and potential identity m
 
 Employment-monitoring assessments were documented for 13 records: 12 showed no identified change of employer, while 1 indicated a possible change. The other 29 records contained findings on educational or professional backgrounds, historical employment, or potential public profiles, providing additional leads for subsequent monitoring.
 
-In 8 cases, the available evidence did not support a reliable identity match. Unverified matches were not attributed to the graduates.
+8 records were classified as not identified because the available evidence was insufficient to establish a reliable match. Unverified matches were not attributed to the graduates.
 
 ### Evidence Across Sources
 

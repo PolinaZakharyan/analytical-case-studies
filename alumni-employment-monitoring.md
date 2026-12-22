@@ -47,3 +47,35 @@ Findings were evaluated based on the strength of identity matches and evidence o
 **Investigation.** A LinkedIn post about completing the Prometheus Business Analyst course, accompanied by a course certificate, provided direct evidence of participation in the training program. The profile also indicated openness to job opportunities specifically in data analytics.
 
 **Finding.** The evidence supported a high-confidence identity match despite an unexpected professional background.
+
+## Results & Findings
+
+Research was completed for 50 graduate records. The initial list provided basic identifying details and a few largely inactive professional profiles, but virtually no usable employment information.
+
+The investigation had two objectives: linking public information to the intended graduates and establishing their employment or other professional activity.
+
+### Research Outcomes
+
+![Alumni research outcomes](assets/alumni-research-outcomes.png)
+
+Research produced biographical or professional findings and potential identity matches for 42 of the 50 records (84%).
+
+Employment-monitoring assessments were documented for 13 records: 12 showed no identified change of employer, while 1 indicated a possible change. The other 29 records contained findings on educational or professional backgrounds, historical employment, or potential public profiles, providing additional leads for subsequent monitoring.
+
+In 8 cases, the available evidence did not support a reliable identity match. Unverified matches were not attributed to the graduates.
+
+### Evidence Across Sources
+
+![Sources documented in final alumni case notes](assets/alumni-source-types-final-notes.png)
+
+Public registers and LinkedIn were among the most frequently documented sources. University records, employer publications, historical materials, and court documents provided additional evidence, particularly in cases where conventional professional profiles were unavailable or insufficient.
+
+### Research Contribution
+
+The findings were compiled into structured research records for the Prometheus team, documenting identified professional activity, supporting sources, and unresolved cases.
+
+Since the monitoring took place shortly after course completion, these records provided a starting point for tracking subsequent employment changes and reviewing new evidence as it became available.
+
+## Limitations
+
+The research relied on publicly available information without direct contact with graduates or access to verified employment records. Limited initial identifiers and incomplete or outdated public profiles sometimes prevented reliable identification or confirmation of current employment.

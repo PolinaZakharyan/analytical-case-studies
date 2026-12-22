@@ -72,7 +72,7 @@ Public registers and LinkedIn were among the most frequently documented sources.
 
 ### Research Contribution
 
-The findings were compiled into structured research records for the Prometheus team, documenting identified professional activity, supporting sources, and unresolved cases.
+The findings were compiled into structured research records for the Prometheus team, documenting professional information, supporting sources, and unresolved cases.
 
 Since the monitoring took place shortly after course completion, these records provided a starting point for tracking subsequent employment changes and reviewing new evidence as it became available.
 
